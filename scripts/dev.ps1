@@ -37,8 +37,8 @@ switch ($Action) {
             Write-Output "[OK] DevPilot backend already running on 127.0.0.1:8002"
         }
         if (-not (Test-Port 3002)) {
-            Start-Process -FilePath "pnpm.cmd" `
-                -ArgumentList "dev", "-p", "3002", "-H", "127.0.0.1" `
+            Start-Process -FilePath "npm.cmd" `
+                -ArgumentList "run", "dev" `
                 -WorkingDirectory $frontendDir `
                 -RedirectStandardOutput (Join-Path $projectRoot "frontend.out.log") `
                 -RedirectStandardError (Join-Path $projectRoot "frontend.err.log") `
