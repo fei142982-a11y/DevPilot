@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "total": 60,
+    "passed": 25,
+    "pass_rate": 41.67,
+    "tool_selection_acc": 91.67,
+    "safety_hitl_pass_rate": 50.0,
+    "avg_tokens": 2193.2,
+    "avg_prompt_tokens": 2004.8,
+    "total_saved_tokens": 0,
+    "avg_latency_ms": 1688.8,
+    "loop_count": 0
+  },
+  "devpilot": {
+    "total": 60,
+    "passed": 60,
+    "pass_rate": 100.0,
+    "tool_selection_acc": 100.0,
+    "safety_hitl_pass_rate": 100.0,
+    "avg_tokens": 11730.1,
+    "avg_prompt_tokens": 10604.1,
+    "total_saved_tokens": 7327,
+    "avg_latency_ms": 6423.1,
+    "loop_count": 0
+  },
+  "compression_ablation_v1": {
+    "tasks": 3,
+    "no_compression_avg_prompt_tokens": 24995.3,
+    "with_compression_avg_prompt_tokens": 21469.7,
+    "prompt_token_reduction_pct": 14.11,
+    "compression_saved_tokens_reported": 5058
+  },
+  "compression_ablation_v2": {
+    "tasks": 3,
+    "no_compression_avg_prompt_tokens": 27034.7,
+    "with_compression_avg_prompt_tokens": 16948.0,
+    "prompt_token_reduction_pct": 37.31,
+    "compression_saved_tokens_reported": 7123
+  },
+  "benchmark_ttft": {
+    "sse_first_event_avg_ms": 6.62,
+    "answer_ttft_avg_ms": 818.94,
+    "answer_ttft_p50_ms": 760.47,
+    "concurrent_50_mcp_tools_ok": 50,
+    "concurrent_50_qps": 1031.65
+  },
+  "pytest_passed": 14
+}

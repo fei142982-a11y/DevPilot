@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/tsconfig.tsbuildinfo
+
+# Secrets & local runtime
+.env
+backend/.env
+*.log
+*.pid
+eval/results/*_raw.json
+eval/results/*_cache.json
+sandbox_repo/.pytest_cache/
+sandbox_repo/**/__pycache__/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
